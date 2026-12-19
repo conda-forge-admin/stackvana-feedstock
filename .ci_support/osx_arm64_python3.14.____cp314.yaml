@@ -16,6 +16,8 @@ eups_product:
 - lsst_distrib
 fortran_compiler:
 - gfortran
+github_actions_labels:
+- blacksmith-6vcpu-macos-latest
 llvm_openmp:
 - '22'
 lsst_pyver:
